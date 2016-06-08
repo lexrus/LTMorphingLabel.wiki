@@ -1,3 +1,4 @@
+- [Vatomium](http://vatomium.com) by [Erik Telepovský](http://pragmaticmates.com)
 - [Atmos](http://www.atmosapp.com) by [@shnhrrsn](https://github.com/shnhrrsn)
 - [The Met Challenge](https://itunes.apple.com/us/app/the-met-challenge/id917662781) by [@lazerwalker](https://github.com/lazerwalker)
 - [Uther](https://github.com/callmewhy/Uther) by [@callmewhy](https://github.com/callmewhy)
