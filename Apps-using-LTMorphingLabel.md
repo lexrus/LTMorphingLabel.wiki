@@ -1,3 +1,4 @@
+- [Speedo[kilo]meter](https://itunes.apple.com/it/app/speedo-kilo-meter/id1228840413?mt=8) by [Alberto Pasca](http://www.albertopasca.it/whiletrue)  
 - [Vatomium](http://vatomium.com) by [Erik Telepovský](http://pragmaticmates.com)
 - [Atmos](http://www.atmosapp.com) by [@shnhrrsn](https://github.com/shnhrrsn)
 - [The Met Challenge](https://itunes.apple.com/us/app/the-met-challenge/id917662781) by [@lazerwalker](https://github.com/lazerwalker)
